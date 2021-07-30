@@ -7,7 +7,7 @@ _Fixations are the most common feature of looking that eye tracking researchers 
 There are multiple ways to detect fixations. 
 SimplifiedEyeTracker have an algorithm which uses thresholds for angular velocities and its durations.
 
-To detect fixations in real-time, we need to check gaze data when it's available. In Tobii.Research.x64, we can watch it with the GazeDataReceived EventHandler. For example, the Tobii EyeTracker 4C fires the event with 90Hz (about 11ms).
+To detect fixations in real-time, we need to check gaze data when it's available. In Tobii.Research.x64, we can watch it with the GazeDataReceived EventHandler. For example, the Tobii EyeTracker 4C fires the event with 90Hz (about every 11ms).
 
 ## Angular Velocities
 We need a threshold of angular velocities for fixation detection. In SimplifiedEyeTracker, angular velocities are described in deg/s. 
@@ -18,4 +18,4 @@ The velocity threshold is 30deg/s by default. You can change it in the construct
 ## Durations
 We also need a threshold of velocity durations for fixation detection. In SimplifiedEyeTracker, velocity durations are described in ms. 
 
-This value describes "How long the eye keeps gaze without saccade?". By default, SimplifiedEyeTracker detect fixations when angular velocities are lower than velocity threshold for 150ms or more.
+This value describes "How long the eye keeps gaze without saccades?". By default, SimplifiedEyeTracker detect fixations when angular velocities are lower than velocity threshold for 150ms or more.
