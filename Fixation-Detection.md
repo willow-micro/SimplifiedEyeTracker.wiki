@@ -1,4 +1,4 @@
-# What is Fixations?
+# What is Fixation?
 See: [Learn about the different types of eye movement - Tobii Pro](https://www.tobiipro.com/learn-and-support/learn/eye-tracking-essentials/types-of-eye-movements/)
 
 _Fixations are the most common feature of looking that eye tracking researchers analyze to make inferences about cognitive processes or states that they are interested in probing. Fixations are those times when our eyes essentially stop scanning about the scene, holding the central foveal vision in place so that the visual system can take in detailed information about what is being looked at._
